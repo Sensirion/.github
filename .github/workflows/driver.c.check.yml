@@ -21,7 +21,7 @@ jobs:
         with:
           sources: "**/*.h,**/*.c,**/*.cpp,**/*.hpp"
           style: file
-      - uses: awalsh128/cache-apt-pkgs-action@v1
+      - uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: cppcheck
           version: 1.0
